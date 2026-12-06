@@ -87,6 +87,7 @@ Software for identifying pricing inefficiencies across markets.
 
 Infrastructure and utilities for builders working in the Polymarket ecosystem.
 
+- **[Fera Terra](https://github.com/FeraTerra/polymarket-paper-trading)** — Local C++23 L3 Price-Time FIFO Shadow-CLOB (`127.0.0.1:8085`) drop-in for `py-clob-client` and MCP server (`npx -y mcp-server-feraterra`) for backtesting Polymarket bots with real queue priority and cancel-latency snipes.  
 - Data pipelines and indexing tools  
 - Testing environments  
 - Automation frameworks  
