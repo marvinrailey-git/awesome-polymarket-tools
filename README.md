@@ -32,7 +32,7 @@ Platforms for data analysis, visualization, and market research.
 - Whale tracking dashboards  
 - Probability and volatility analysis tools  
 - Historical data explorers  
-
+- [PolyAudit](https://polyaudit.site) — 100% read-only Polymarket wallet auditor: blind 50/50 OOS backtest, +3¢ copy-slippage simulation, bond-farm / YES+NO arbitrage / thin-books (<$50K) trap detector, and bankroll sizing. ([Live 169-Whale Benchmark](https://polyaudit.site/traps))
 
 ## 🧩 SDKs & APIs
 
