@@ -87,6 +87,7 @@ Software for identifying pricing inefficiencies across markets.
 
 Infrastructure and utilities for builders working in the Polymarket ecosystem.
 
+- **[Fera Terra](https://feraterra.app)**: Read-only Polymarket `@username` and `0x` wallet auditor, whale copyability leaderboard (`/whales`), 19-tool MCP server (`npx -y mcp-server-feraterra`), and local C++23 L3 FIFO Shadow-CLOB (`127.0.0.1:8085`) for `py-clob-client`.  
 - Data pipelines and indexing tools  
 - Testing environments  
 - Automation frameworks  
