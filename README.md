@@ -29,6 +29,7 @@ Platforms for data analysis, visualization, and market research.
 
 - **MarketPulse Analytics** — Real-time dashboards for tracking market trends, liquidity, and sentiment.  
 - **Prediction Insights** — Research-focused analytics with expert commentary and reports.  
+- **[ProbScout](https://probscout.com/)** — AI prediction market analyzer for Polymarket and Kalshi, comparing independent GPT and Claude probability estimates, contract resolution rules, cited evidence and trader analytics. Free market browsing; paid AI research.  
 - Whale tracking dashboards  
 - Probability and volatility analysis tools  
 - Historical data explorers  
