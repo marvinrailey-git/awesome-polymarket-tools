@@ -53,6 +53,7 @@ Monitoring systems that notify users of important market events.
 - Real-time probability change alerts  
 - Custom notification systems for traders  
 
+- **[THEY KNOW](https://t.me/polyinsider_radar_bot)** — On-chain fresh insider wallet detector with Polygon Gnosis Safe `nonce()` verification, multi-wallet Cluster Sweep alerts, and live whale tracking ([60m public feed](https://t.me/theyknow_feed)).  
 
 ## 📈 Dashboards
 
